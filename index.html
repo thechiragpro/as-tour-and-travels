@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A.S Tour & Travels - Not For Basic Travels</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#0F172A]">
+
+  <!-- Header -->
+  <header>
+    <div class="header-wrapper">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">✈️</span>
+        <span class="logo-text">A.S Tour & Travels</span>
+      </a>
+
+      <nav id="nav-menu">
+        <a href="index.html" class="active">Home</a>
+        <a href="rail-enquiry.html">Rail</a>
+        <a href="flight-enquiry.html">Flight</a>
+        <a href="packages.html">Packages</a>
+        <a href="cabs.html">Cabs</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div style="display: flex; align-items: center; gap: 1rem;">
+        <button class="header-cta" onclick="document.querySelector('.enquiry-modal').classList.remove('hidden')">Book Your Trip</button>
+        <button class="mobile-menu-btn" id="mobile-menu-toggle">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-subtitle">Premium Travel Experiences</div>
+      <h1>Not For Basic Travels</h1>
+      <p>Luxury journeys, unforgettable memories, expert guidance. Your premium adventure starts here.</p>
+      <div class="hero-buttons">
+        <button class="btn btn-primary" onclick="scrollToEnquiry()">Plan Your Journey</button>
+        <button class="btn btn-secondary" onclick="document.getElementById('tours').scrollIntoView({behavior: 'smooth'})">Explore Tours</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Enquiry Cards -->
+  <section style="padding: 4rem 2rem; background: #0B1C2D;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Start Your Journey Today</h2>
+        <p style="color: var(--text-muted);">Choose your travel style</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card" style="cursor: pointer;" onclick="window.location.href='rail-enquiry.html'">
+          <div class="card-icon">🚆</div>
+          <h3>Rail Enquiry</h3>
+          <p>Book premium rail tickets and packages across India</p>
+          <div style="margin-top: 1.5rem; color: var(--accent); font-weight: 600;">Get Quotes →</div>
+        </div>
+        <div class="card" style="cursor: pointer;" onclick="window.location.href='flight-enquiry.html'">
+          <div class="card-icon">✈️</div>
+          <h3>Flight Booking</h3>
+          <p>Exclusive flight deals and customized travel packages</p>
+          <div style="margin-top: 1.5rem; color: var(--accent); font-weight: 600;">Get Quotes →</div>
+        </div>
+        <div class="card" style="cursor: pointer;" onclick="window.location.href='cabs.html'">
+          <div class="card-icon">🚗</div>
+          <h3>Cab Services</h3>
+          <p>Premium transportation with professional drivers</p>
+          <div style="margin-top: 1.5rem; color: var(--accent); font-weight: 600;">Get Quotes →</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Tours -->
+  <section style="padding: 5rem 2rem;" id="tours">
+    <div class="container">
+      <div class="section-header">
+        <h2>Featured Tour Packages</h2>
+        <p style="color: var(--text-muted);">Handpicked luxury experiences</p>
+      </div>
+      <div class="grid grid-2" id="featured-tours">
+        <div class="skeleton" style="height: 300px; border-radius: 0.75rem;"></div>
+        <div class="skeleton" style="height: 300px; border-radius: 0.75rem;"></div>
+        <div class="skeleton" style="height: 300px; border-radius: 0.75rem;"></div>
+        <div class="skeleton" style="height: 300px; border-radius: 0.75rem;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section style="padding: 5rem 2rem; background: #0B1C2D;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Why Choose Us?</h2>
+        <p style="color: var(--text-muted);">Experience premium travel with excellence</p>
+      </div>
+      <div class="grid grid-4">
+        <div class="card">
+          <div class="card-icon">🏆</div>
+          <h3>Expert Planning</h3>
+          <p>Customized itineraries crafted by travel experts</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">💎</div>
+          <h3>Premium Quality</h3>
+          <p>Handpicked hotels and exclusive experiences</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🛡️</div>
+          <h3>Trust & Safety</h3>
+          <p>100% secure bookings with 24/7 support</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">💰</div>
+          <h3>Best Value</h3>
+          <p>Competitive prices without compromising quality</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section style="padding: 5rem 2rem;">
+    <div class="container">
+      <div class="grid grid-4" style="text-align: center;">
+        <div>
+          <div style="font-size: 2.5rem; font-weight: 700; color: var(--accent); margin-bottom: 0.5rem;"><span class="stat-counter" data-target="5000">0</span>+</div>
+          <p style="color: var(--text-muted);">Happy Travelers</p>
+        </div>
+        <div>
+          <div style="font-size: 2.5rem; font-weight: 700; color: var(--accent); margin-bottom: 0.5rem;"><span class="stat-counter" data-target="250">0</span>+</div>
+          <p style="color: var(--text-muted);">Destinations</p>
+        </div>
+        <div>
+          <div style="font-size: 2.5rem; font-weight: 700; color: var(--accent); margin-bottom: 0.5rem;"><span class="stat-counter" data-target="15">0</span>+</div>
+          <p style="color: var(--text-muted);">Years Experience</p>
+        </div>
+        <div>
+          <div style="font-size: 2.5rem; font-weight: 700; color: var(--accent); margin-bottom: 0.5rem;">98%</div>
+          <p style="color: var(--text-muted);">Satisfaction Rate</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section style="padding: 5rem 2rem; background: #0B1C2D;">
+    <div class="container">
+      <div class="section-header">
+        <h2>Client Testimonials</h2>
+        <p style="color: var(--text-muted);">What our travelers say</p>
+      </div>
+      <div class="grid grid-3" id="testimonials-slider">
+        <div class="skeleton-avatar" style="height: 300px; border-radius: 0.75rem;"></div>
+        <div class="skeleton-avatar" style="height: 300px; border-radius: 0.75rem;"></div>
+        <div class="skeleton-avatar" style="height: 300px; border-radius: 0.75rem;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partners -->
+  <section style="padding: 3rem 2rem;">
+    <div class="container">
+      <div style="text-align: center; margin-bottom: 2rem;">
+        <h3>Trusted Partnerships</h3>
+      </div>
+      <div style="display: flex; align-items: center; justify-content: center; gap: 2rem; flex-wrap: wrap; opacity: 0.7;">
+        <span style="font-size: 1.5rem; font-weight: 700;">🏨</span>
+        <span style="font-size: 1.5rem; font-weight: 700;">✈️</span>
+        <span style="font-size: 1.5rem; font-weight: 700;">🚂</span>
+        <span style="font-size: 1.5rem; font-weight: 700;">🚗</span>
+        <span style="font-size: 1.5rem; font-weight: 700;">🏖️</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section style="padding: 5rem 2rem; background: linear-gradient(135deg, #0B1C2D, #1A2741); text-align: center;">
+    <div class="container">
+      <h2 style="margin-bottom: 1rem;">Ready to Travel Premium?</h2>
+      <p style="color: var(--text-muted); margin-bottom: 2rem; font-size: 1.1rem;">Get personalized travel recommendations from our experts</p>
+      <button class="btn btn-primary" onclick="document.querySelector('.enquiry-modal').classList.remove('hidden')">Get Free Consultation</button>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-section">
+        <h4>A.S Tour & Travels</h4>
+        <p style="color: var(--text-muted); margin-bottom: 1rem;">Premium travel experiences for discerning travelers. Not for basic travels.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="rail-enquiry.html">Rail Booking</a></li>
+          <li><a href="flight-enquiry.html">Flight Booking</a></li>
+          <li><a href="packages.html">Tour Packages</a></li>
+          <li><a href="cabs.html">Cab Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="admin/login.html">Admin</a></li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact</h4>
+        <ul>
+          <li>📧 <a href="mailto:info@astravels.com">info@astravels.com</a></li>
+          <li>📱 <a href="tel:+919876543210">+91-9876-543-210</a></li>
+          <li>🕐 24/7 Support</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 A.S Tour & Travels. All rights reserved. | Not For Basic Travels</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/919876543210" target="_blank" class="whatsapp-btn">💬</a>
+
+  <!-- Enquiry Modal -->
+  <div class="enquiry-modal hidden" style="position: fixed; inset: 0; background: rgba(0,0,0,0.7); display: none; align-items: center; justify-content: center; z-index: 2000;">
+    <div style="background: var(--card-bg); border: 1px solid var(--border); border-radius: 0.75rem; padding: 2rem; max-width: 500px; width: 90%;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
+        <h3>Book Your Trip</h3>
+        <button onclick="this.closest('.enquiry-modal').classList.add('hidden')" style="background: none; border: none; color: var(--text); font-size: 1.5rem; cursor: pointer;">×</button>
+      </div>
+      <form id="enquiry-form" style="display: flex; flex-direction: column;">
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="travel-date">Preferred Travel Date</label>
+        <input type="date" id="travel-date" name="travel-date" required>
+
+        <label for="travel-type">Travel Type</label>
+        <select id="travel-type" name="travel-type" required>
+          <option value="">Select...</option>
+          <option value="rail">Rail</option>
+          <option value="flight">Flight</option>
+          <option value="package">Tour Package</option>
+          <option value="cab">Cab Service</option>
+        </select>
+
+        <button type="submit" class="btn btn-primary" style="margin-top: 1rem;">Send Enquiry</button>
+      </form>
+    </div>
+  </div>
+
+  <script type="module">
+    import { db } from './js/firebase.js';
+    import { loadFeaturedTours } from './js/packages.js';
+    import { loadTestimonials } from './js/testimonials.js';
+    import { collection, addDoc } from 'https://www.gstatic.com/firebasejs/12.8.0/firebase-firestore.js';
+
+    // Load featured tours
+    await loadFeaturedTours('#featured-tours');
+
+    // Load testimonials
+    await loadTestimonials('#testimonials-slider');
+
+    // Mobile menu toggle
+    document.getElementById('mobile-menu-toggle').addEventListener('click', () => {
+      document.getElementById('nav-menu').classList.toggle('active');
+    });
+
+    // Smooth scroll for stats counter
+    const observerOptions = {
+      threshold: 0.5
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const counters = document.querySelectorAll('.stat-counter');
+          counters.forEach(counter => {
+            const target = parseInt(counter.dataset.target);
+            const increment = target / 50;
+            let current = 0;
+
+            const updateCount = () => {
+              current += increment;
+              if (current < target) {
+                counter.textContent = Math.floor(current);
+                requestAnimationFrame(updateCount);
+              } else {
+                counter.textContent = target;
+              }
+            };
+
+            updateCount();
+          });
+
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    const statsSection = document.querySelector('[data-target]')?.closest('section');
+    if (statsSection) observer.observe(statsSection);
+
+    // Enquiry form submission
+    document.getElementById('enquiry-form').addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const data = {
+        name: document.getElementById('name').value,
+        email: document.getElementById('email').value,
+        phone: document.getElementById('phone').value,
+        travelDate: document.getElementById('travel-date').value,
+        travelType: document.getElementById('travel-type').value,
+        timestamp: new Date()
+      };
+
+      await addDoc(collection(db, 'enquiries'), data);
+      alert('Enquiry sent successfully! We will contact you soon.');
+      document.querySelector('.enquiry-modal').classList.add('hidden');
+      document.getElementById('enquiry-form').reset();
+    });
+
+    function scrollToEnquiry() {
+      const modal = document.querySelector('.enquiry-modal');
+      modal.classList.remove('hidden');
+      modal.style.display = 'flex';
+    }
+
+    window.scrollToEnquiry = scrollToEnquiry;
+  </script>
+</body>
+</html>
